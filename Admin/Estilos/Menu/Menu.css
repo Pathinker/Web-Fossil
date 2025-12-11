@@ -1,0 +1,159 @@
+*{
+
+    margin: 0;
+
+}
+
+header{
+
+    display: grid;
+    grid-template-columns: 1.5fr 3fr 1fr;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: black;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    width: 100%;
+
+}
+
+.Cabecera{
+
+    font-family: FreeMono, monospace;
+    margin-left: 10px;
+
+}
+
+a:link, a:visited, a:hover, a:active {
+
+    color: inherit; /* Hereda el color del texto del elemento padre */
+    text-decoration: none; /* Elimina el subrayado */
+
+}
+
+.Cabecera > a:link {
+
+    color: white; /* Color inicial del texto */
+    text-decoration: underline; /* Subrayado */
+    text-decoration-color: white; /* Color inicial del subrayado */
+    transition: color 0.5s ease-in-out, text-decoration-color 0.5s ease-in-out; /* Animación */
+}
+  
+.Cabecera > a:hover {
+
+    color: gray; /* Color del texto al pasar el cursor sobre él */
+    text-decoration-color: gray; 
+
+}
+
+
+#Titulo{
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    grid-column: 1;
+    font-size: 40px;
+    font-weight: 100;
+    
+}
+
+#Menu {
+
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: 100%; /* Añadido para ocupar el 100% verticalmente */
+    color: white;
+    width: 100%;
+    height: 100%;
+    
+}
+
+.Elemento {
+
+    border-left: 3px solid white;
+    color: white;
+    text-align: center;
+    height: 100%; /* Añadido para ocupar el 100% verticalmente */
+    display: flex;
+    align-items: center; /* Añadido para centrar verticalmente el texto */
+    justify-content: center; /* Añadido para centrar horizontalmente el texto */
+
+}
+
+
+#Inicio{
+
+    grid-column: 1;
+    
+
+}
+
+#Empleados{
+
+    grid-column: 2;
+    
+}
+
+#Productos{
+
+    grid-column: 3;
+    
+
+}
+
+#Promociones{
+
+    grid-column: 4;
+
+}
+
+
+#Pedidos{
+
+    grid-column: 5;
+    
+}
+
+#Bienvenido{
+
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    grid-column: 6;
+    color: white; /* Restablece el color al valor por defecto */
+    text-decoration-color: initial; 
+
+}
+
+#Bien{
+
+    grid-row: 1;
+
+}
+
+#Variable{
+
+    grid-row: 2;
+
+}
+
+#Sesion{
+
+    grid-column: 7;
+    border-right: 3px solid white;
+
+}
+
+
+#Regresar{
+
+    display: flex;
+    grid-column: 3;
+    font-size: 20px;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 20px;
+    text-decoration: underline;
+
+}

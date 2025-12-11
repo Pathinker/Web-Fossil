@@ -1,0 +1,470 @@
+html,*{
+
+    margin: 0;
+    padding: 0;
+
+}
+.navegador nav{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 8rem;
+
+}
+
+.logo{
+
+    display: flex;
+    width: 10rem;
+    justify-content: center;
+    padding: 0 2rem;
+    height: 8rem;
+
+}
+
+.logo img{
+
+    width: 10rem;
+    height: 8rem;
+
+}
+
+.secciones{
+
+    padding:  0 5rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.secciones a{
+
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+
+}
+
+.secciones a:hover{
+
+    color: rgb(60, 153, 240);
+
+}
+
+.banners{
+
+    width: 100%;
+    height: 40rem;
+
+}
+
+.banners img{
+
+    width: 100%;
+    height: 40rem;
+
+}
+
+.productos{
+
+    padding: 1rem;
+
+}
+
+.productos h1{
+
+    margin: 2rem auto;
+    text-align: center;
+    font-size: 3rem;
+
+}
+
+.lista-productos{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    padding: 1rem;
+    gap: 40px;
+
+}
+
+.producto{
+
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 2px solid black;
+    margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.producto h2, .producto p {
+
+    margin: 10px auto;
+
+}
+
+.producto img{
+
+    margin: 0 auto;
+    width: 300px;
+
+}
+
+.producto a{
+
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    border-radius: 1rem;
+    padding: 10px 20px;
+    
+}
+
+footer{
+
+    padding: 1rem;
+    background-color: black;
+
+}
+
+footer h1{
+
+    margin: 2rem 0;
+    text-align: center;
+
+}
+
+footer h1, footer h2{
+
+    color: white;
+}
+
+.redes{
+
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.redes a{
+
+    margin: auto 1rem;
+    display: flex;
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    
+}
+
+.contactanos h1{
+
+    margin: 1.5rem;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.contactanos h3{
+
+    font-size: 2rem;
+    text-align: center;
+}
+
+.contactanos form{
+
+    margin: 0 auto;
+    max-width: 1500px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.contactanos form label{
+
+    font-size: 1.5rem;
+
+}
+
+.contactanos form input{
+
+    height: 40px;
+}
+
+.contactanos form button{
+
+    height: 40px;
+    width: 100px;
+    margin: 2rem auto;
+    color: white;
+    background-color: black;
+    border-radius: 1rem;
+    border: none;
+
+}
+
+.visualizar-producto{
+
+    max-width: 1280px;
+    margin: 0 auto;
+
+}
+
+.datos-producto{
+
+    padding: 5rem 1rem ;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+
+}
+.datos-producto div h1{
+
+    margin: 1rem auto;
+    font-size: 2rem;
+
+}
+.datos-producto div h3{
+
+    margin: 1rem auto;
+    font-size: 1.5rem;
+
+}
+
+.datos-producto div p{
+
+    margin: .5rem auto;
+
+}
+
+.datos-producto div button{
+
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+    border: none;
+    margin-top: 1rem;
+
+}
+
+.productos-relacionados{
+
+    padding: 5rem 1rem;
+    gap: 1rem ;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+
+}
+
+.lista-todos-productos{
+
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+
+}
+
+.todos-productos{
+
+    padding: 2rem
+
+}
+
+.todos-productos h1{
+
+    font-size: 3rem;
+    text-align: center;
+    margin: 2rem auto;
+
+}
+
+.carrito{
+
+    margin: 0 auto;
+    max-width: 1200px;
+
+}
+
+.carrito2{
+
+    margin: 0 auto;
+    max-width: 1200px;
+
+}
+
+.columnas{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    text-align: center;
+
+}
+
+.columnas2{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    text-align: center;
+
+}
+
+.columnas p{
+
+    border: 1px solid black;
+    padding: 1rem;
+
+}
+
+.columnas2 p{
+
+    border: 1px solid black;
+    padding: 1rem;
+
+}
+
+.filas{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.filas2{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.filas p, .filas a{
+
+    border: 1px solid black;
+    padding: 1rem;
+    margin: 0;
+
+}
+
+.filas a{
+
+    background-color: black;
+    color: white;
+
+}
+
+.filas a:hover{
+
+    cursor: pointer;
+
+} 
+
+.filas2 p{
+
+    border: 1px solid black;
+    padding: 1rem;
+    margin: 0;
+
+}  
+
+.filas input{
+
+    height: 45px;
+
+}
+
+.filas .boton{
+
+    margin: 2rem auto;
+
+}
+
+.filas2 .boton{
+
+    margin: 2rem auto;
+
+}
+
+.contenedor{
+
+    margin: 0 auto;
+    max-width: 1200px;
+
+}
+
+.header{
+
+    color: white;
+    background-color: black;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.header h1{
+
+    text-align: center;
+
+}
+
+.registro{
+
+    border: 1px solid black;
+    max-width: 400px;
+    margin: 5rem auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.registro h1{
+
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: black;
+
+}
+
+.registro input{
+
+    box-shadow: none;
+    background-color: rgba(128, 128, 128, 0.329);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 1rem  auto;
+    padding: 0 2rem;
+
+}
+
+.registro button{
+
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 1rem  auto;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+    
+}

@@ -1,0 +1,64 @@
+*{
+
+    margin: 0;
+
+}
+
+#Titulo{
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    grid-column: 1;
+    font-size: 40px;
+    font-weight: 100;
+    
+}
+
+#Contenedor{
+
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    height: 60%;
+    place-items: center;
+    border: 5px solid black;
+    background-color: black;    
+    margin-top: 6.5%;
+    margin-left: 6.5%;
+    margin-right: 6.5%;
+    border: 5px solid lightgray;
+    
+
+}
+
+#Imagen{
+
+    grid-column: 1;
+    width: 70%;
+    max-height: 70%;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid white;
+         
+}
+
+#Imagen img{
+        
+    max-width: 100%; 
+    height: auto;
+    position: relative;
+    display: block;
+    
+}
+
+#Contenido{
+
+    display: flex;
+    grid-column: 2;
+    align-items: center;
+    justify-content: center;
+    text-align: center; 
+    color: white;
+    font-size: 40px;
+
+}

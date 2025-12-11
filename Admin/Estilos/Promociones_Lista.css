@@ -1,0 +1,186 @@
+#text{
+
+    margin-right: 6%;
+
+}
+
+.Contenido{
+
+    margin: 6.5%;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.Lista{
+
+    display: grid;
+
+
+}
+
+.Frente{
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: white;
+    background-color: black;
+    padding: 0.5%;
+    font-weight: bold;
+
+    
+}
+
+#ID{
+
+    grid-column: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid white;
+
+
+}
+
+#Nombre{
+
+    grid-column: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid white;
+
+}
+
+#Status{
+
+    grid-column: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid white;
+    
+}
+
+#Detalles{
+
+    grid-column: 4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid white;
+
+}
+
+#Opciones{
+
+    grid-column: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+footer {
+
+    position: fixed; /* Fija el footer en la parte inferior */
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: black;
+    height: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.Datos{
+
+    display: grid;
+    grid-template-rows: repeat(auto-fill minmax(100px, 1fr));
+    grid-row: span 1;
+
+}
+
+.Contenedor{
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+}
+
+.ID{
+
+    grid-column: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    font-weight: bold;
+
+}
+
+.Nombre{
+
+    grid-column: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px solid black;
+
+}
+
+.Status{
+
+    grid-column: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    cursor: pointer;
+    text-decoration: underline;
+
+}
+
+.Detalles{
+
+    grid-column: 4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    cursor: pointer;
+    text-decoration: underline;
+
+}
+
+.Opciones{
+
+    grid-column: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    cursor: pointer;
+    text-decoration: underline;
+
+}
+
+.Status:hover{
+
+    color: blueviolet;
+
+}
+
+.Datos > div:nth-child(odd) {
+    background-color: white; /* Color para filas impares */
+}
+
+.Datos > div:nth-child(even) {
+    background-color: lightgray; /* Color para filas pares */
+}
